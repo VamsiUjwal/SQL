@@ -1,0 +1,2 @@
+create database nani
+select *from nani
